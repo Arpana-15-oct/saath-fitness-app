@@ -1,0 +1,10 @@
+name = "saath-coach"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+# Crew storage. No id needed: Wrangler 4.45+ creates it on deploy.
+[[kv_namespaces]]
+binding = "CREW"
